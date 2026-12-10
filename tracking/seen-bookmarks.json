@@ -1,13 +1,15 @@
 {
-  "proposed": [
+  "proposed": [],
+  "built": [],
+  "skipped": [
     {
       "id": "motion-claude-video-editing",
       "title": "Motion: Claude for Video Editing (API + MCP)",
       "url": "https://x.com/motion_so/status/2130914079346917503",
       "date": "2026-12-10",
-      "source": "like"
+      "source": "like",
+      "reason": "needs paid API credits",
+      "skipped_date": "2026-12-10"
     }
-  ],
-  "built": [],
-  "skipped": []
+  ]
 }
